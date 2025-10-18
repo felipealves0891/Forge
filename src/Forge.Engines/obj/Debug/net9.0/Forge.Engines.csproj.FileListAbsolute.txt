@@ -1,0 +1,15 @@
+D:\Source\Repos\Dotnet\Forge\src\Forge.Engines\obj\Debug\net9.0\Forge.Engines.csproj.AssemblyReference.cache
+D:\Source\Repos\Dotnet\Forge\src\Forge.Engines\obj\Debug\net9.0\Forge.Engines.GeneratedMSBuildEditorConfig.editorconfig
+D:\Source\Repos\Dotnet\Forge\src\Forge.Engines\obj\Debug\net9.0\Forge.Engines.AssemblyInfoInputs.cache
+D:\Source\Repos\Dotnet\Forge\src\Forge.Engines\obj\Debug\net9.0\Forge.Engines.AssemblyInfo.cs
+D:\Source\Repos\Dotnet\Forge\src\Forge.Engines\obj\Debug\net9.0\Forge.Engines.csproj.CoreCompileInputs.cache
+D:\Source\Repos\Dotnet\Forge\src\Forge.Engines\bin\Debug\net9.0\Forge.Engines.deps.json
+D:\Source\Repos\Dotnet\Forge\src\Forge.Engines\bin\Debug\net9.0\Forge.Engines.dll
+D:\Source\Repos\Dotnet\Forge\src\Forge.Engines\bin\Debug\net9.0\Forge.Engines.pdb
+D:\Source\Repos\Dotnet\Forge\src\Forge.Engines\bin\Debug\net9.0\Forge.Core.dll
+D:\Source\Repos\Dotnet\Forge\src\Forge.Engines\bin\Debug\net9.0\Forge.Core.pdb
+D:\Source\Repos\Dotnet\Forge\src\Forge.Engines\obj\Debug\net9.0\Forge.En.5713691C.Up2Date
+D:\Source\Repos\Dotnet\Forge\src\Forge.Engines\obj\Debug\net9.0\Forge.Engines.dll
+D:\Source\Repos\Dotnet\Forge\src\Forge.Engines\obj\Debug\net9.0\refint\Forge.Engines.dll
+D:\Source\Repos\Dotnet\Forge\src\Forge.Engines\obj\Debug\net9.0\Forge.Engines.pdb
+D:\Source\Repos\Dotnet\Forge\src\Forge.Engines\obj\Debug\net9.0\ref\Forge.Engines.dll

@@ -1,0 +1,11 @@
+D:\Source\Repos\Dotnet\Forge\src\Forge.Core\obj\Debug\net9.0\Forge.Core.GeneratedMSBuildEditorConfig.editorconfig
+D:\Source\Repos\Dotnet\Forge\src\Forge.Core\obj\Debug\net9.0\Forge.Core.AssemblyInfoInputs.cache
+D:\Source\Repos\Dotnet\Forge\src\Forge.Core\obj\Debug\net9.0\Forge.Core.AssemblyInfo.cs
+D:\Source\Repos\Dotnet\Forge\src\Forge.Core\obj\Debug\net9.0\Forge.Core.csproj.CoreCompileInputs.cache
+D:\Source\Repos\Dotnet\Forge\src\Forge.Core\bin\Debug\net9.0\Forge.Core.deps.json
+D:\Source\Repos\Dotnet\Forge\src\Forge.Core\bin\Debug\net9.0\Forge.Core.dll
+D:\Source\Repos\Dotnet\Forge\src\Forge.Core\bin\Debug\net9.0\Forge.Core.pdb
+D:\Source\Repos\Dotnet\Forge\src\Forge.Core\obj\Debug\net9.0\Forge.Core.dll
+D:\Source\Repos\Dotnet\Forge\src\Forge.Core\obj\Debug\net9.0\refint\Forge.Core.dll
+D:\Source\Repos\Dotnet\Forge\src\Forge.Core\obj\Debug\net9.0\Forge.Core.pdb
+D:\Source\Repos\Dotnet\Forge\src\Forge.Core\obj\Debug\net9.0\ref\Forge.Core.dll
